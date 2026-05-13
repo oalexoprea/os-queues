@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Actions Workflow Search",
+  "version": "1.0",
+  "description": "Adds a search field for workflows in the GitHub Actions tab.",
+  "content_scripts": [
+    {
+      "matches": ["*://github.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

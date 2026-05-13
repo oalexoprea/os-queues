@@ -1,0 +1,15 @@
+#gh-actions-search-input {
+  box-sizing: border-box;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border-default, #d0d7de);
+  background-color: var(--color-canvas-default, #ffffff);
+  color: var(--color-fg-default, #24292f);
+  width: 100%;
+}
+
+html[data-color-mode="dark"] #gh-actions-search-input {
+  border-color: var(--color-border-default, #30363d);
+  background-color: var(--color-canvas-default, #0d1117);
+  color: var(--color-fg-default, #c9d1d9);
+}
