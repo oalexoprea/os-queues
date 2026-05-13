@@ -5,7 +5,7 @@
   "description": "Adds a search field for workflows in the GitHub Actions tab.",
   "content_scripts": [
     {
-      "matches": ["*://github.com/*"],
+      "matches": ["https://github.com/*/*/actions*"],
       "js": ["content.js"],
       "css": ["styles.css"]
     }
