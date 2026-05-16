@@ -1,0 +1,34 @@
+name: Build OS Queues Sim
+
+on:
+  push:
+    paths:
+      - 'os-queues-sim/**'
+      - '.github/workflows/build-os-queues-sim.yml'
+  pull_request:
+    paths:
+      - 'os-queues-sim/**'
+      - '.github/workflows/build-os-queues-sim.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    defaults:
+      run:
+        working-directory: ./os-queues-sim
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Go
+      uses: actions/setup-go@v5
+      with:
+        go-version: '1.21'
+        cache-dependency-path: os-queues-sim/go.sum
+
+    - name: Build
+      run: go build -v ./...
+
+    - name: Test
+      run: go test -v ./...
